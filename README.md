@@ -8,12 +8,12 @@
 <!-- START_STATS -->
 | Package | Latest Version | Total Downloads | Django Packages Score | Documentation |
 | :--- | :---: | ---: | :---: | :---: |
-| [django-octo](https://github.com/jeanpmodev/django_octo) | `0.1.28` | [9,730](https://pepy.tech/projects/django-octo) | [56](https://djangopackages.org/packages/p/django_octo/) | [Read the Docs ↗](https://django-octo.readthedocs.io/en/latest/) |
-| [django-octo-seo](https://github.com/jeanpmodev/django_octo_seo) | `0.2.0` | [5,078](https://pepy.tech/projects/django-octo-seo) | [49](https://djangopackages.org/packages/p/django_octo_seo/) | [Read the Docs ↗](https://django-octo.readthedocs.io/en/latest/seo/) |
-| [django-octo-security](https://github.com/jeanpmodev/django_octo_security) | `0.1.1` | [1,482](https://pepy.tech/projects/django-octo-security) | [48](https://djangopackages.org/packages/p/django_octo_security/) | [Read the Docs ↗](https://django-octo.readthedocs.io/en/latest/security/) |
-| [django-octo-aurora](https://github.com/jeanpmodev/django_octo_aurora) | `0.1.1` | [834](https://pepy.tech/projects/django-octo-aurora) | [48](https://djangopackages.org/packages/p/django_octo_aurora/) | [Read the Docs ↗](https://django-octo.readthedocs.io/en/latest/aurora/) |
-| [django-octo-uml](https://github.com/jeanpmodev/django_octo_uml) | `0.1.1` | [1,200](https://pepy.tech/projects/django-octo-uml) | [54](https://djangopackages.org/packages/p/django_octo_uml/) | [Read the Docs ↗](https://django-octo.readthedocs.io/en/latest/uml/) |
-| [django-octo-qa](https://github.com/jeanpmodev/django_octo_qa) | `0.2.0` | [5,361](https://pepy.tech/projects/django-octo-qa) | [55](https://djangopackages.org/packages/p/django_octo_qa/) | [Read the Docs ↗](https://django-octo.readthedocs.io/en/latest/qa/) |
+| [django-octo](https://github.com/jeanpmodev/django_octo) | `0.1.28` | [9,730](https://pepy.tech/projects/django-octo) | [56](https://djangopackages.org/packages/p/django_octo/) | [![PyPkgScore](https://pypkgscore.com/badge/django-octo.svg)](https://pypkgscore.com/p/django-octo/) |
+| [django-octo-seo](https://github.com/jeanpmodev/django_octo_seo) | `0.2.0` | [5,078](https://pepy.tech/projects/django-octo-seo) | [49](https://djangopackages.org/packages/p/django_octo_seo/) | [![PyPkgScore](https://pypkgscore.com/badge/django-octo-seo.svg)](https://pypkgscore.com/p/django-octo-seo/) |
+| [django-octo-security](https://github.com/jeanpmodev/django_octo_security) | `0.1.1` | [1,482](https://pepy.tech/projects/django-octo-security) | [48](https://djangopackages.org/packages/p/django_octo_security/) | [![PyPkgScore](https://pypkgscore.com/badge/django-octo-security.svg)](https://pypkgscore.com/p/django-octo-security/) |
+| [django-octo-aurora](https://github.com/jeanpmodev/django_octo_aurora) | `0.1.1` | [834](https://pepy.tech/projects/django-octo-aurora) | [48](https://djangopackages.org/packages/p/django_octo_aurora/) | [![PyPkgScore](https://pypkgscore.com/badge/django-octo-aurora.svg)](https://pypkgscore.com/p/django-octo-aurora/) |
+| [django-octo-uml](https://github.com/jeanpmodev/django_octo_uml) | `0.1.1` | [1,200](https://pepy.tech/projects/django_octo_uml) | [54](https://djangopackages.org/packages/p/django_octo_uml/) | [![PyPkgScore](https://pypkgscore.com/badge/django-octo-uml.svg)](https://pypkgscore.com/p/django-octo-uml/) |
+| [django-octo-qa](https://github.com/jeanpmodev/django_octo_qa) | `0.2.0` | [5,361](https://pepy.tech/projects/django_octo-qa) | [55](https://djangopackages.org/packages/p/django_octo_qa/) | [![PyPkgScore](https://pypkgscore.com/badge/django-octo-qa.svg)](https://pypkgscore.com/p/django-octo-qa/) |
 | **Ecosystem Total** | — | **23,685** | — | **[Full Hub ↗](https://django-octo.readthedocs.io/en/latest/)** |
 <!-- END_STATS -->
 

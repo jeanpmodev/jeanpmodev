@@ -8,13 +8,13 @@
 <!-- START_STATS -->
 | Package | Latest Version | Total Downloads | Django Packages Score | PyPkgScore |
 | :--- | :---: | ---: | :---: | :---: |
-| [django-octo](https://github.com/jeanpmodev/django_octo) | `0.1.28` | [10,291](https://pepy.tech/projects/django-octo) | [56](https://djangopackages.org/packages/p/django_octo/) | [![PyPkgScore](https://pypkgscore.com/badge/django-octo.svg)](https://pypkgscore.com/p/django-octo/) |
-| [django-octo-seo](https://github.com/jeanpmodev/django_octo_seo) | `0.2.0` | [5,343](https://pepy.tech/projects/django-octo-seo) | [49](https://djangopackages.org/packages/p/django_octo_seo/) | [![PyPkgScore](https://pypkgscore.com/badge/django-octo-seo.svg)](https://pypkgscore.com/p/django-octo-seo/) |
-| [django-octo-security](https://github.com/jeanpmodev/django_octo_security) | `0.1.1` | [1,555](https://pepy.tech/projects/django-octo-security) | [48](https://djangopackages.org/packages/p/django_octo_security/) | [![PyPkgScore](https://pypkgscore.com/badge/django-octo-security.svg)](https://pypkgscore.com/p/django-octo-security/) |
-| [django-octo-aurora](https://github.com/jeanpmodev/django_octo_aurora) | `0.1.1` | [880](https://pepy.tech/projects/django-octo-aurora) | [48](https://djangopackages.org/packages/p/django_octo_aurora/) | [![PyPkgScore](https://pypkgscore.com/badge/django-octo-aurora.svg)](https://pypkgscore.com/p/django-octo-aurora/) |
-| [django-octo-uml](https://github.com/jeanpmodev/django_octo_uml) | `0.1.1` | [1,276](https://pepy.tech/projects/django-octo-uml) | [54](https://djangopackages.org/packages/p/django_octo_uml/) | [![PyPkgScore](https://pypkgscore.com/badge/django-octo-uml.svg)](https://pypkgscore.com/p/django-octo-uml/) |
-| [django-octo-qa](https://github.com/jeanpmodev/django_octo_qa) | `0.2.0` | [5,727](https://pepy.tech/projects/django-octo-qa) | [55](https://djangopackages.org/packages/p/django_octo_qa/) | [![PyPkgScore](https://pypkgscore.com/badge/django-octo-qa.svg)](https://pypkgscore.com/p/django-octo-qa/) |
-| **Ecosystem Total** | — | **25,072** | — | **[Audit Hub ↗](https://pypkgscore.com/)** |
+| [django-octo](https://github.com/jeanpmodev/django_octo) | `0.1.28` | [10,368](https://pepy.tech/projects/django-octo) | [56](https://djangopackages.org/packages/p/django_octo/) | [![PyPkgScore](https://pypkgscore.com/badge/django-octo.svg)](https://pypkgscore.com/p/django-octo/) |
+| [django-octo-seo](https://github.com/jeanpmodev/django_octo_seo) | `0.2.0` | [5,363](https://pepy.tech/projects/django-octo-seo) | [49](https://djangopackages.org/packages/p/django_octo_seo/) | [![PyPkgScore](https://pypkgscore.com/badge/django-octo-seo.svg)](https://pypkgscore.com/p/django-octo-seo/) |
+| [django-octo-security](https://github.com/jeanpmodev/django_octo_security) | `0.1.1` | [1,570](https://pepy.tech/projects/django-octo-security) | [48](https://djangopackages.org/packages/p/django_octo_security/) | [![PyPkgScore](https://pypkgscore.com/badge/django-octo-security.svg)](https://pypkgscore.com/p/django-octo-security/) |
+| [django-octo-aurora](https://github.com/jeanpmodev/django_octo_aurora) | `0.1.1` | [884](https://pepy.tech/projects/django-octo-aurora) | [48](https://djangopackages.org/packages/p/django_octo_aurora/) | [![PyPkgScore](https://pypkgscore.com/badge/django-octo-aurora.svg)](https://pypkgscore.com/p/django-octo-aurora/) |
+| [django-octo-uml](https://github.com/jeanpmodev/django_octo_uml) | `0.1.1` | [1,283](https://pepy.tech/projects/django-octo-uml) | [54](https://djangopackages.org/packages/p/django_octo_uml/) | [![PyPkgScore](https://pypkgscore.com/badge/django-octo-uml.svg)](https://pypkgscore.com/p/django-octo-uml/) |
+| [django-octo-qa](https://github.com/jeanpmodev/django_octo_qa) | `0.2.0` | [5,749](https://pepy.tech/projects/django-octo-qa) | [55](https://djangopackages.org/packages/p/django_octo_qa/) | [![PyPkgScore](https://pypkgscore.com/badge/django-octo-qa.svg)](https://pypkgscore.com/p/django-octo-qa/) |
+| **Ecosystem Total** | — | **25,217** | — | **[Audit Hub ↗](https://pypkgscore.com/)** |
 <!-- END_STATS -->
 
 ### Stack:
